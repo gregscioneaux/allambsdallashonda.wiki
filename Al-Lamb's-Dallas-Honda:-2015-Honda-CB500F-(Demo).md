@@ -1,0 +1,5 @@
+![1](http://i.imgur.com/5CieE82.jpg)
+
+**[Honda’s new CB500F](https://www.dallashonda.com/street/street_sport/2015-honda-cb500f/)** is the new, stylish, more comfortable, sport bike. With its sleek new look, the CB500F allows for riders to find a more comfortable and classic riding position while maintaining performance, because of the lower 30 inch seat, and it’s powerful 471cc motor. It is the perfect sport bike for riders who are looking to advance through a displacement class, as well as for anyone who enjoys stylish mid-weight **[motorcycles](http://www.cyclesoup.com/dealers/30939)**.
+
+The CB500F allows for riders to sit in a more upright position, allowing for a more comfortable riding and commuting, while also increasing passenger comfortability. In addition, the CB500F is lighter than other 500cc **[motorcycles](http://www.yellowpages.com/dallas-tx/mip/al-lambs-dallas-honda-21892849)**, allowing for better handling, and for riders to more easily back it up into parking spots, as well as put it on its side stand.
